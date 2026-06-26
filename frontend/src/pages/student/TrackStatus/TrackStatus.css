@@ -1,0 +1,250 @@
+/* ============ Track Status ============ */
+.track-status-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  animation: fadeInUp 0.5s var(--ease-out);
+}
+
+.track-status-container h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+}
+
+.track-status-container form {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+.track-status-container input[type="text"] {
+  flex: 1;
+  max-width: 400px;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-glass);
+  background: var(--bg-input);
+  color: var(--text-primary);
+  font-size: 1rem;
+  transition: all var(--transition-normal);
+}
+
+.track-status-container input[type="text"]:focus {
+  border-color: var(--color-violet);
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+}
+
+.track-status-container input[type="text"]::placeholder {
+  color: var(--text-muted);
+}
+
+.track-status-container button {
+  padding: 0.85rem 1.8rem;
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+
+.track-status-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow-violet);
+}
+
+.track-status-container .error {
+  color: var(--color-danger);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Complaint Result Card */
+.complaint-result {
+  background: var(--bg-glass);
+  backdrop-filter: var(--blur-glass);
+  -webkit-backdrop-filter: var(--blur-glass);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  animation: scaleIn 0.4s var(--ease-out);
+}
+
+.complaint-result h3 {
+  font-size: 1.3rem;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.complaint-result p {
+  color: var(--text-secondary);
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.complaint-result p strong {
+  color: var(--text-primary);
+}
+
+/* Status Timeline */
+.status-timeline {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin: 2rem 0;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.status-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  flex: 1;
+  min-width: 100px;
+}
+
+.status-dot {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--bg-glass-strong);
+  border: 2px solid var(--border-glass);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  transition: all var(--transition-normal);
+  z-index: 1;
+}
+
+.status-step.active .status-dot {
+  background: var(--gradient-primary);
+  border-color: var(--color-violet);
+  color: white;
+  box-shadow: var(--shadow-glow-violet);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.status-step.completed .status-dot {
+  background: var(--color-success);
+  border-color: var(--color-success);
+  color: white;
+}
+
+.status-step.rejected .status-dot {
+  background: var(--color-danger);
+  border-color: var(--color-danger);
+  color: white;
+}
+
+.status-label {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-align: center;
+}
+
+.status-step.active .status-label,
+.status-step.completed .status-label {
+  color: var(--text-primary);
+}
+
+.status-connector {
+  flex: 1;
+  height: 3px;
+  background: var(--border-glass);
+  min-width: 30px;
+  margin-top: -18px;
+}
+
+.status-connector.active {
+  background: var(--gradient-primary);
+}
+
+/* Updates Timeline */
+.updates-section {
+  margin-top: 2rem;
+}
+
+.updates-section h4 {
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.update-item {
+  background: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  transition: all var(--transition-fast);
+}
+
+.update-item:hover {
+  border-color: var(--border-glow);
+}
+
+.update-item p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Attachment */
+.attachments-section {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.attachment-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: var(--gradient-primary);
+  color: white;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all var(--transition-normal);
+}
+
+.attachment-link:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow-violet);
+  color: white;
+}
+
+.track-status-container .complaint-attachment img {
+  max-width: 300px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-glass);
+  margin-top: 0.5rem;
+}
+
+.track-status-container .complaint-attachment a {
+  color: var(--color-cyan);
+  font-weight: 500;
+}
+
+.track-status-container .complaint-attachment a:hover {
+  color: var(--color-violet);
+}

@@ -1,0 +1,151 @@
+/* ============ Register Page ============ */
+.register-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: var(--bg-primary);
+  padding: 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.register-page::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background:
+    radial-gradient(ellipse at 60% 30%, rgba(16, 185, 129, 0.12) 0%, transparent 50%),
+    radial-gradient(ellipse at 30% 70%, rgba(6, 182, 212, 0.08) 0%, transparent 50%);
+  animation: gradientShift 12s ease-in-out infinite alternate;
+  background-size: 200% 200%;
+}
+
+.register-box {
+  max-width: 420px;
+  width: 100%;
+  padding: 2.5rem;
+  background: var(--bg-glass);
+  backdrop-filter: var(--blur-glass);
+  -webkit-backdrop-filter: var(--blur-glass);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  z-index: 1;
+  animation: scaleIn 0.5s var(--ease-out);
+}
+
+.register-box h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #10b981, #06b6d4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.register-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.register-box label {
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 0.2rem;
+  font-size: 0.9rem;
+}
+
+.register-box input,
+.register-box select {
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  transition: all var(--transition-normal);
+  width: 100%;
+  background: var(--bg-input);
+  color: var(--text-primary);
+}
+
+.register-box input:focus,
+.register-box select:focus {
+  border-color: var(--color-success);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.register-box input::placeholder {
+  color: var(--text-muted);
+}
+
+.register-box button {
+  padding: 0.9rem;
+  background: linear-gradient(135deg, #10b981, #06b6d4);
+  background-size: 200% 200%;
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  margin-top: 0.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.register-box button::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: 0.5s;
+}
+
+.register-box button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
+}
+
+.register-box button:hover::after {
+  left: 100%;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.login-link a {
+  color: var(--color-success);
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.login-link a:hover {
+  color: var(--color-cyan);
+}
+
+@media (max-width: 480px) {
+  .register-box {
+    padding: 1.5rem;
+    border-radius: var(--radius-lg);
+  }
+  .register-box h2 {
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+  }
+}

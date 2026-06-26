@@ -1,0 +1,63 @@
+/* ============ Admin Feedback ============ */
+.admin-feedback {
+  max-width: 950px;
+  margin: 2rem auto;
+  padding: 2rem;
+  animation: fadeIn 0.4s ease;
+}
+
+.admin-feedback h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+  background: var(--gradient-accent);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.admin-feedback table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--bg-glass);
+  backdrop-filter: var(--blur-light);
+  -webkit-backdrop-filter: var(--blur-light);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.admin-feedback th,
+.admin-feedback td {
+  padding: 1rem 1.2rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.admin-feedback th {
+  background: rgba(236, 72, 153, 0.1);
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.admin-feedback td {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.admin-feedback tbody tr {
+  transition: all var(--transition-fast);
+}
+
+.admin-feedback tbody tr:hover {
+  background: rgba(236, 72, 153, 0.05);
+}
+
+.admin-feedback tbody tr:last-child td {
+  border-bottom: none;
+}

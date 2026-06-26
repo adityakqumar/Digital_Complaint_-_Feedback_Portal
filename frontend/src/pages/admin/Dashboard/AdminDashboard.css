@@ -1,0 +1,60 @@
+/* ============ Admin Dashboard ============ */
+.admin-dashboard {
+  padding: 1.5rem;
+  animation: fadeIn 0.4s ease;
+}
+
+.admin-dashboard h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+  background: var(--gradient-accent);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.stat-card {
+  padding: 1.5rem;
+  background: var(--bg-glass);
+  backdrop-filter: var(--blur-light);
+  -webkit-backdrop-filter: var(--blur-light);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 1.05rem;
+  transition: all var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+  animation: fadeInUp 0.4s ease both;
+}
+
+.stat-card:nth-child(1) {
+  border-left: 3px solid var(--color-violet);
+}
+.stat-card:nth-child(2) {
+  border-left: 3px solid var(--color-warning);
+  animation-delay: 0.05s;
+}
+.stat-card:nth-child(3) {
+  border-left: 3px solid var(--color-info);
+  animation-delay: 0.1s;
+}
+.stat-card:nth-child(4) {
+  border-left: 3px solid var(--color-success);
+  animation-delay: 0.15s;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-glow-violet);
+  border-color: var(--border-glow);
+}
